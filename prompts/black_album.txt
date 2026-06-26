@@ -1,0 +1,5 @@
+POSITIVE:
+album cover art, minimalist design, large coiled black serpent snake on matte black background, subtle dark texture, heavy metal aesthetic, high contrast, simple powerful composition, slight vignette, professional album artwork
+
+NEGATIVE:
+colorful, complex background, blurry, low quality, watermark, text, bright colors, cartoonish, detailed scenery

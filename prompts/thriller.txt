@@ -1,0 +1,5 @@
+POSITIVE:
+album cover art, gothic horror aesthetic, moonlit graveyard at midnight, zombies rising from the ground, dramatic horror movie poster composition, orange fire and candle glow, dark fog, cinematic dramatic lighting, detailed digital painting, highly detailed, sharp focus
+
+NEGATIVE:
+blurry, low quality, watermark, cartoonish, bright daylight, cheerful colors, text errors, modern pop aesthetic

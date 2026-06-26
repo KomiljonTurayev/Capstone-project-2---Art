@@ -1,0 +1,5 @@
+POSITIVE:
+movie poster, cyberpunk aesthetic, man in long black trench coat and sunglasses standing in dark rain-soaked city street, green digital rain code falling from sky, neon green glow, dystopian futuristic atmosphere, cinematic dramatic lighting, highly detailed digital painting, sharp focus, film noir
+
+NEGATIVE:
+blurry, low quality, watermark, bright colors, cartoon, cheerful, daytime, text errors, simple background

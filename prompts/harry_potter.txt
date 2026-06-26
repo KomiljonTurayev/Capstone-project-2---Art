@@ -1,0 +1,5 @@
+POSITIVE:
+fantasy book cover art, young wizard with round glasses and lightning bolt scar, holding a glowing wand, Hogwarts castle in misty background, magical golden sparkles and stars, painterly illustration style, warm amber and deep blue tones, enchanted atmosphere, detailed digital painting, storybook aesthetic
+
+NEGATIVE:
+blurry, low quality, watermark, realistic photo, dark horror, modern, cartoonish, text errors

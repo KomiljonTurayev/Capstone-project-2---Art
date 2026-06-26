@@ -1,0 +1,5 @@
+POSITIVE:
+dystopian book cover art, 1984 George Orwell, massive surveillance eye watching from dark storm clouds, Soviet constructivist propaganda poster style, bold red and black color scheme, industrial city silhouette below, totalitarian atmosphere, highly detailed digital painting, dramatic lighting, sharp edges
+
+NEGATIVE:
+blurry, low quality, watermark, text errors, cartoonish, bright colors, modern design, cheerful
